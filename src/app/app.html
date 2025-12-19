@@ -1,0 +1,29 @@
+<main class=" flex flex-col justify-center items-center">
+    <section class="bg-black w-screen text-white font-bold sticky top-0">
+        <nav class="mx-7">
+            <div class="left-side">
+                <h1>Rai Umer Farooq </h1>
+            </div>
+            <div class="middle-side">
+                <div>
+
+                    <ul class="flex gap-5">
+    
+                       @for(link of navlinks; track link.label){
+                        <li class="hover:scale-125 transition-all duration-200">
+                            <a [routerLink]="link.link">{{link.label}}</a>
+                        </li>
+                       }
+                    </ul>
+                </div>
+            </div>
+            <div class="right-side">
+                <div>Farooq</div>
+            </div>
+        </nav>
+
+    </section>
+    <div class="">
+    <router-outlet></router-outlet>
+</div>
+</main>

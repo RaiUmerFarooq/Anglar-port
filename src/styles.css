@@ -1,0 +1,21 @@
+/* You can add global styles to this file, and also import other style files */
+
+@import "tailwindcss";
+
+@layer base{
+    nav{
+        @apply flex justify-between items-center p-4;
+    }
+}
+@layer components{
+    .left-side{
+        @apply flex justify-start items-center;
+    }
+    .middle-side{
+        @apply flex justify-center items-center;
+    }
+    .right-side{
+        @apply flex justify-end items-center;
+    }
+}
+
