@@ -28,9 +28,10 @@ export class Hero implements AfterViewInit {
     },
       {
         scale: 1.1,
-        ease: 'power1.inOut'
+        ease: 'power1.inOut',
 
       }
     )
+    
   }
 }
